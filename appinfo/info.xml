@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<info>
+    <id>yandextelemost</id>
+    <name>Яндекс Телемост интеграция</name>
+    <summary>Автоматическое создание ссылок на видеовстречи Яндекс Телемост</summary>
+    <description>Добавляет кнопку в форму создания события календаря для быстрого создания ссылки на встречу в Яндекс Телемост.</description>
+    <version>1.0.0</version>
+    <licence>agpl</licence>
+    <author>Andrey Fedorov</author>
+    <namespace>YandexTelemost</namespace>
+    <category>integration</category>
+    <dependencies>
+        <nextcloud min-version="27" max-version="31"/>
+    </dependencies>
+</info>
